@@ -1,4 +1,4 @@
-Ratings / Performance
+## Ratings / Performance
 <table border="1" cellspacing="0">
 <tbody>
 <tr>
@@ -129,14 +129,15 @@ Ratings / Performance
 </tbody>
 </table>
 
-Dimensions
+
+## Dimensions  
 ![http://www.ia.omron.com/product/item/img/0/E00000509591.gif](http://www.ia.omron.com/product/item/img/0/E00000509591.gif)
 
-Output circuit diagram
+## Output circuit diagram  
 ![http://www.ia.omron.com/product/item/img/0/E00000935582.gif](http://www.ia.omron.com/product/item/img/0/E00000935582.gif)
 
-Connected specification chart
+## Connected specification chart  
 ![http://www.ia.omron.com/product/item/img/0/E00000509576.gif](http://www.ia.omron.com/product/item/img/0/E00000509576.gif)
 
-Timing chart
+## Timing chart  
 ![http://www.ia.omron.com/product/item/img/0/E00000509570.gif](http://www.ia.omron.com/product/item/img/0/E00000509570.gif)
