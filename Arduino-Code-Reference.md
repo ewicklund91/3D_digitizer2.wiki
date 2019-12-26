@@ -19,3 +19,4 @@ In general, the const keyword is preferred for defining constants and should be 
 ## #void  
 https://www.arduino.cc/reference/en/language/variables/data-types/void/  
 ### Description  
+The void keyword is used only in function declarations. It indicates that the function is expected to return no information to the function from which it was called.
