@@ -17,5 +17,5 @@ This can have some unwanted side effects though, if for example, a constant name
 In general, the const keyword is preferred for defining constants and should be used instead of #define.
 
 ## #void  
-https://www.arduino.cc/reference/en/language/structure/further-syntax/void/  
+https://www.arduino.cc/reference/en/language/variables/data-types/void/  
 ### Description  
