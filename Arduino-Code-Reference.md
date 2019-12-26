@@ -20,3 +20,15 @@ In general, the const keyword is preferred for defining constants and should be 
 https://www.arduino.cc/reference/en/language/variables/data-types/void/  
 ### Description  
 The void keyword is used only in function declarations. It indicates that the function is expected to return no information to the function from which it was called.
+
+## #float  
+https://www.arduino.cc/reference/en/language/variables/data-types/float/  
+### Description  
+Datatype for floating-point numbers, a number that has a decimal point. Floating-point numbers are often used to approximate analog and continuous values because they have greater resolution than integers. Floating-point numbers can be as large as 3.4028235E+38 and as low as -3.4028235E+38. They are stored as 32 bits (4 bytes) of information.
+
+### Syntax  
+float var = val;
+
+### Parameters  
+var: variable name.  
+val: the value you assign to that variable.  
